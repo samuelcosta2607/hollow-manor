@@ -1,0 +1,28 @@
+﻿HOLLOW MANOR
+============
+
+WINDOWS 10/11
+  1. Extraia o .zip inteiro (botão direito > Extrair Tudo). Não rode de dentro do zip.
+  2. Dê duplo clique em "Jogar.bat".
+     - Se o Windows mostrar "O Windows protegeu o computador", clique em
+       "Mais informações" > "Executar assim mesmo".
+  3. O jogo abre numa janela do Edge (ou Chrome). Clique na tela para começar.
+  Não precisa instalar nada: se o Python estiver instalado ele é usado,
+  senão o lançador usa o PowerShell que já vem no Windows.
+  Para sair, feche a janela do jogo e a janela preta do lançador.
+
+MAC
+  Duplo clique em "Jogar.command" (precisa do Python 3: já vem com o Xcode
+  Command Line Tools ou pelo python.org). Se o macOS bloquear, botão direito >
+  Abrir.
+
+QUALQUER SISTEMA COM PYTHON 3.8+
+  python jogar.py
+
+DICAS
+  - Use um navegador atualizado (Edge, Chrome ou Firefox) com aceleração de
+    hardware ligada. Em notebooks com duas placas de vídeo, configure o
+    Edge/Chrome para usar a placa dedicada (Configurações do Windows >
+    Sistema > Tela > Elementos gráficos).
+  - Se ficar pesado, baixe a qualidade em Opções.
+  - O jogo salva no navegador: use sempre o mesmo navegador para manter o save.

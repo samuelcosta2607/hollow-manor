@@ -1,0 +1,5 @@
+*.bat -text
+*.ps1 -text
+LEIA-ME.txt -text
+*.command text eol=lf
+*.py text eol=lf

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HOLLOW MANOR — A Mansão Hollow</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23120808%27/%3E%3Ctext x=%2716%27 y=%2725%27 font-size=%2724%27 text-anchor=%27middle%27 fill=%27%23a11818%27 font-family=%27serif%27%3EH%3C/text%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-B4-d6Eni.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BTEGgLGM.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="view"></canvas>
+
+  <!-- efeitos de tela -->
+  <div id="vignette"></div>
+  <canvas id="grain"></canvas>
+  <div id="damage"></div>
+  <div id="fade"></div>
+  <div id="grab">
+    <div id="grab-title"></div>
+    <div id="grab-how">ACERTE O MOMENTO: aperte <b>E</b> quando o anel branco encostar no círculo e ficar <span>verde</span></div>
+    <div id="grab-ring">
+      <div id="grab-target"></div>
+      <div id="grab-outer"></div>
+      <div id="grab-key">E</div>
+    </div>
+    <div id="grab-bar"><i></i></div>
+    <div id="grab-legend"><b class="t-perf">PERFEITO</b> solta de uma · <b class="t-great">ÓTIMO</b> ×2 · <b class="t-good">BOM</b> ×4 · <b class="t-poor">RUIM</b> ×6</div>
+    <div id="grab-result"></div>
+  </div>
+  <div id="deathtext"><span>VOCÊ MORREU</span></div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="objective"></div>
+    <div id="crosshair"><i></i><i></i><i></i><i></i></div>
+    <div id="prompt"></div>
+    <div id="subtitle"></div>
+    <div id="toasts"></div>
+    <div id="health-box">
+      <canvas id="ecg" width="220" height="70"></canvas>
+      <div id="health-label">BOM</div>
+    </div>
+    <div id="weapon-hub"></div>
+    <div id="weapon-box">
+      <div id="weapon-name">—</div>
+      <div id="ammo"><span id="ammo-mag">0</span><span id="ammo-sep">/</span><span id="ammo-res">0</span></div>
+      <div id="weapon-hint"></div>
+    </div>
+    <div id="boss-bar" class="hidden"><div id="boss-name">O GUARDIÃO</div><div id="boss-fill"><i></i></div></div>
+    <div id="hints">
+      <span>WASD mover</span><span>Shift correr</span><span>Botão dir./Q mirar</span><span>Clique/F atirar</span>
+      <span>1-5 barra rápida</span><span>R recarregar</span><span>E interagir</span><span>Espaço empurrar</span><span>H curar</span><span>Tab inventário</span><span>M mapa</span>
+    </div>
+  </div>
+
+  <!-- Título -->
+  <div id="title" class="screen">
+    <div class="title-inner">
+      <div class="small">UM JOGO DE SOBREVIVÊNCIA E TERROR</div>
+      <h1>HOLLOW<br/><span>MANOR</span></h1>
+      <div class="tag">A casa nunca esquece quem entra.</div>
+      <div class="menu">
+        <button id="btn-new">Novo Jogo</button>
+        <button id="btn-continue">Continuar</button>
+        <button id="btn-controls">Controles</button>
+        <button id="btn-options">Opções</button>
+      </div>
+      <div class="foot">Use fones de ouvido · Jogue no escuro · Clique para capturar o mouse</div>
+    </div>
+  </div>
+
+  <!-- Introdução -->
+  <div id="intro" class="screen hidden"><div id="intro-text"></div><div id="intro-skip">Pressione qualquer tecla para continuar</div></div>
+
+  <!-- Pausa -->
+  <div id="pause" class="screen hidden">
+    <div class="panel">
+      <h2>PAUSADO</h2>
+      <div id="pause-objective"></div>
+      <div class="menu">
+        <button id="btn-resume">Continuar</button>
+        <button id="btn-pause-options">Opções</button>
+        <button id="btn-pause-controls">Controles</button>
+        <button id="btn-quit">Menu Principal</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controles -->
+  <div id="controls" class="screen hidden">
+    <div class="panel wide">
+      <h2>CONTROLES</h2>
+      <table>
+        <tr><td>W A S D</td><td>Mover</td></tr>
+        <tr><td>Mouse / Trackpad</td><td>Olhar</td></tr>
+        <tr><td>Shift</td><td>Correr</td></tr>
+        <tr><td>Botão direito ou Q (segurar)</td><td>Mirar</td></tr>
+        <tr><td>Botão esquerdo ou F</td><td>Atirar (mirando)</td></tr>
+        <tr><td>R</td><td>Recarregar</td></tr>
+        <tr><td>Espaço</td><td>Empurrar inimigo próximo</td></tr>
+        <tr><td>E</td><td>Interagir / pegar / abrir</td></tr>
+        <tr><td>H</td><td>Usar item de cura</td></tr>
+        <tr><td>1 / 2</td><td>Trocar de arma</td></tr>
+        <tr><td>Tab ou I</td><td>Inventário</td></tr>
+        <tr><td>M</td><td>Mapa</td></tr>
+        <tr><td>Esc</td><td>Pausar</td></tr>
+      </table>
+      <div class="menu"><button class="btn-back">Voltar</button></div>
+    </div>
+  </div>
+
+  <!-- Opções -->
+  <div id="options" class="screen hidden">
+    <div class="panel wide">
+      <h2>OPÇÕES</h2>
+      <label>Sensibilidade do mouse <input type="range" id="opt-sens" min="0.3" max="3" step="0.05" value="1" /></label>
+      <label>Volume geral <input type="range" id="opt-vol" min="0" max="1" step="0.05" value="0.8" /></label>
+      <label>Qualidade gráfica
+        <select id="opt-quality"><option value="low">Baixa</option><option value="med" selected>Média</option><option value="high">Alta</option></select>
+      </label>
+      <label>Dificuldade
+        <select id="opt-diff"><option value="easy">Fácil</option><option value="normal" selected>Normal</option><option value="hard">Difícil</option></select>
+      </label>
+      <label>Inverter eixo Y <input type="checkbox" id="opt-invert" /></label>
+      <div class="menu"><button class="btn-back">Voltar</button></div>
+    </div>
+  </div>
+
+  <!-- Inventário -->
+  <div id="inventory" class="screen hidden">
+    <div class="panel inv">
+      <h2>INVENTÁRIO</h2>
+      <div class="inv-grid">
+        <div id="inv-list"></div>
+        <div id="inv-detail"><div id="inv-title"></div><div id="inv-desc"></div><div id="inv-actions"></div><div id="inv-hotbar"></div></div>
+      </div>
+      <div id="inv-objective"></div>
+      <div class="foot">Tab / I para fechar</div>
+    </div>
+  </div>
+
+  <!-- Nota -->
+  <div id="note" class="screen hidden">
+    <div class="paper"><h3 id="note-title"></h3><div id="note-body"></div><div class="foot">E ou Esc para fechar</div></div>
+  </div>
+
+  <!-- Cofre -->
+  <div id="keypad" class="screen hidden">
+    <div class="panel">
+      <h2 id="keypad-title">COFRE</h2>
+      <div id="keypad-digits"></div>
+      <div class="foot">↑ ↓ trocam o número · ← → mudam de dígito · Enter confirma · Esc sai</div>
+      <div class="menu"><button id="keypad-ok">Confirmar</button><button id="keypad-cancel">Sair</button></div>
+      <div id="keypad-msg"></div>
+    </div>
+  </div>
+
+  <!-- Mapa -->
+  <div id="map" class="screen hidden">
+    <div class="panel wide">
+      <h2 id="map-title">MAPA</h2>
+      <canvas id="mapcanvas" width="860" height="520"></canvas>
+      <div class="foot">M ou Esc para fechar</div>
+    </div>
+  </div>
+
+  <!-- Game over / fim -->
+  <div id="gameover" class="screen hidden">
+    <div class="over-inner"><h1>VOCÊ MORREU</h1><div class="menu"><button id="btn-retry">Carregar último save</button><button id="btn-restart">Recomeçar</button><button id="btn-over-menu">Menu Principal</button></div></div>
+  </div>
+  <div id="ending" class="screen hidden">
+    <div class="over-inner"><h1>VOCÊ ESCAPOU</h1><div id="ending-text"></div><div id="ending-stats"></div><div class="menu"><button id="btn-end-menu">Menu Principal</button></div></div>
+  </div>
+
+  <div id="loading" class="screen"><div>Carregando a mansão<span id="loading-dots">...</span></div><div id="loading-bar"><i></i></div></div>
+</div>
+</body>
+</html>
