@@ -8,7 +8,7 @@ Survival horror em 3D no estilo clássico: uma mansão isolada, munição contad
 
 Vá em **[Releases](../../releases/latest)** e baixe um destes:
 
-- **`HollowManor-Instalador.exe`**: instala o jogo com atalho no Menu Iniciar e na área de trabalho.
+- **`HollowManor-Instalador.exe`**: instalador em português; cria atalho no Menu Iniciar, pergunta se você quer o atalho na área de trabalho e já pode abrir o jogo no final.
 - **`HollowManor.exe`**: versão portátil, sem instalar; é só dar dois cliques.
 
 O jogo abre na própria janela. **F11** alterna a tela cheia.
@@ -26,6 +26,13 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 
 **Mac:** dois cliques em `Jogar.command` (precisa de Python 3).
 **Qualquer sistema com Python 3.8+:** `python jogar.py`
+
+## Novidades da versão 1.2
+
+- Personagens novos, modelados em 3D: a agente, os zumbis, o brutamonte, o Carrasco, o fantasma, o chefe e os cães (as animações continuam as mesmas).
+- Jogo mais leve: o cenário e os personagens usam bem menos chamadas de desenho por quadro.
+- Distância de visão maior por padrão (dá para mudar em **Opções**).
+- Instalador novo, com imagem do jogo e em português.
 
 ## Controles
 

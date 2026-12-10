@@ -2,7 +2,7 @@
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Hollow Manor",
   "mainBinaryName": "HollowManor",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "identifier": "io.github.samuelcosta2607.hollowmanor",
   "build": {
     "frontendDist": "../jogo"
@@ -30,7 +30,9 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "publisher": "samuelcosta2607",
     "shortDescription": "Survival horror 3D",
     "icon": [
@@ -41,8 +43,25 @@
       "icons/icon.ico"
     ],
     "windows": {
-      "webviewInstallMode": { "type": "downloadBootstrapper" },
-      "nsis": { "installMode": "currentUser" }
-    }
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "PortugueseBR"
+        ],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico",
+        "headerImage": "instalador/cabecalho.bmp",
+        "sidebarImage": "instalador/lateral.bmp",
+        "uninstallerHeaderImage": "instalador/cabecalho.bmp",
+        "startMenuFolder": "Hollow Manor",
+        "compression": "lzma"
+      }
+    },
+    "copyright": "Hollow Manor - jogo independente",
+    "category": "Game",
+    "longDescription": "Hollow Manor: survival horror em 3D. Explore a mansão, resolva enigmas e sobreviva."
   }
 }
