@@ -27,6 +27,13 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 **Mac:** dois cliques em `Jogar.command` (precisa de Python 3).
 **Qualquer sistema com Python 3.8+:** `python jogar.py`
 
+## Novidades da versão 1.4
+
+- **Sustos novos, em 3D:** no lugar da cara desenhada, quem salta na tela é o próprio monstro (zumbi, brutamonte, rastejante, cão, Carrasco, chefe ou fantasma), com a boca escancarada, luz de baixo e a cabeça tremendo. O zumbi do susto é igual ao que te pegou.
+- Ao morrer, o **VOCÊ MORREU** aparece primeiro, e logo depois vem o susto.
+- **Controle** (Xbox, PlayStation e outros): dá para jogar e usar os menus todos pelo controle, que vibra no susto, ao levar dano e ao atirar. Veja os botões em **Controles**.
+- Botão **Sair do jogo** no menu principal e na pausa.
+
 ## Novidades da versão 1.3
 
 - Agarrões novos: quando um inimigo te agarra, aperte **E**, **Espaço** ou **clique sem parar** para se soltar antes da mordida.
@@ -66,6 +73,20 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 | Tab | Inventário |
 | M | Mapa |
 | F11 | Tela cheia (app) |
+
+| Controle (Xbox / PlayStation) | Ação |
+|---|---|
+| Analógico esquerdo / direito | Mover / Olhar |
+| LB / L1 (segurar) | Correr |
+| LT / L2 (segurar) | Mirar |
+| RT / R2 | Atirar |
+| A / X | Interagir, se soltar |
+| B / Círculo | Empurrar |
+| X / Quadrado | Recarregar |
+| Y / Triângulo | Inventário |
+| RB / R1 | Curar |
+| Cruz ◀ ▶ / ▲ | Trocar de arma / Lanterna |
+| View / Start | Mapa / Pausar |
 
 ## Dicas
 
