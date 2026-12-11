@@ -27,6 +27,18 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 **Mac:** dois cliques em `Jogar.command` (precisa de Python 3).
 **Qualquer sistema com Python 3.8+:** `python jogar.py`
 
+## Novidades da versão 1.3
+
+- Agarrões novos: quando um inimigo te agarra, aperte **E**, **Espaço** ou **clique sem parar** para se soltar antes da mordida.
+- As **lareiras** são os pontos de salvar: acenda uma com **E** para gravar o jogo.
+- Jardim externo novo, com uma horda de zumbis, munição de escopeta e um diário.
+- Janelas de verdade (vidro, cortinas, céu noturno) que quebram quando os cães entram.
+- O andar de cima agora aparece certo do alto da escada e do saguão.
+- Portas com batente e parede por cima; zumbis não atravessam mais porta aberta nem parede quando são empurrados.
+- Câmera bate menos nas paredes e nos cantos.
+- Barra rápida com 8 espaços e inventário separado em Armas, Cura, Chaves e Arquivos.
+- Ao morrer e jogar de novo, a mansão volta ao estado inicial (janelas, sangue e tudo mais).
+
 ## Novidades da versão 1.2
 
 - Personagens novos, modelados em 3D: a agente, os zumbis, o brutamonte, o Carrasco, o fantasma, o chefe e os cães (as animações continuam as mesmas).
@@ -42,7 +54,7 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 | Shift | Correr |
 | Botão direito / Q | Mirar |
 | Clique / F | Atirar |
-| 1–5 | Barra rápida |
+| 1–8 | Barra rápida |
 | R | Recarregar |
 | E | Interagir |
 | Espaço | Empurrar |
