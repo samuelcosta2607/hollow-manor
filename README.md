@@ -39,6 +39,7 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 - Barra rápida com 8 espaços e inventário separado em Armas, Cura, Chaves e Arquivos.
 - Ao morrer e jogar de novo, a mansão volta ao estado inicial (janelas, sangue e tudo mais).
 - **1.3.1:** a passagem em arco entre a galeria e o salão ganhou parede e batente (a quina não pisca mais), e os quadros voltaram para a altura certa (alguns ficavam escondidos acima do teto).
+- **1.3.2:** as duas folhas da porta principal agora se encontram no meio (antes ficava uma fresta com a luz de fora).
 
 ## Novidades da versão 1.2
 

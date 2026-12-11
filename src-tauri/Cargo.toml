@@ -1,6 +1,6 @@
 [package]
 name = "hollow-manor"
-version = "1.3.1"
+version = "1.3.2"
 description = "Hollow Manor - survival horror"
 edition = "2021"
 
