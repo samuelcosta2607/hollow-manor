@@ -41,6 +41,7 @@ Não precisa instalar nada. Se o Python estiver instalado, o lançador usa ele; 
 - **1.3.1:** a passagem em arco entre a galeria e o salão ganhou parede e batente (a quina não pisca mais), e os quadros voltaram para a altura certa (alguns ficavam escondidos acima do teto).
 - **1.3.2:** as duas folhas da porta principal agora se encontram no meio (antes ficava uma fresta com a luz de fora).
 - **1.3.3:** quinas corrigidas no resto da casa: nenhuma parede atravessa mais a da sala ao lado (fim da faixa de azulejo da cozinha aparecendo no canto do jardim).
+- **1.3.4:** o susto da fantasma não deve mais bugar o vídeo no Windows, e pausar no meio do susto não deixa mais a tela presa no preto.
 
 ## Novidades da versão 1.2
 
